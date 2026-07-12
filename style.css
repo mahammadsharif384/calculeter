@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+   padding: 0;
+    box-sizing: border-box;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+ background-image: url("ali.jpg");
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+}
+.m{
+  display: grid;
+  grid-template-columns:50px 50px 50px 50px;
+  background: transparent;
+}
+#n{
+  height: 50px;
+  width: 50px;
+  border: 0.5px solid black;
+  padding: 10.2px;
+}
+#n:active{
+  background-color: rgb(219, 19, 19);
+}
+#n:hover{
+  background-color: rgb(12, 12, 216);
+}
+
+
+#res{
+  height: 50px;
+  width: 50px;
+  border: 0.5px solid black;
+  padding: 10.2px;
+
+
+}
+#r{
+ height: 25px;
+ width: 200px;
+ margin-bottom: 0.5em;
+ text-align: right;
+ font-size: 1.5em;
+ background-color: rgba(4, 4, 58, 0.251);
+}
